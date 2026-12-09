@@ -420,3 +420,18 @@
     font-size: .8rem;
   }
 }
+
+
+/* ===== IMAGEM COMPLETA DA SEÇÃO QUEM SOMOS ===== */
+#sobre > div > div:first-child {
+  height: auto !important;
+  min-height: 0 !important;
+}
+
+#sobre > div > div:first-child img {
+  display: block;
+  width: 100%;
+  height: auto !important;
+  min-height: 0 !important;
+  object-fit: contain !important;
+}
